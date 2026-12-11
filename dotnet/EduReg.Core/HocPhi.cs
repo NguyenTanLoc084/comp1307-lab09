@@ -22,7 +22,7 @@ public static class HocPhi
         {
             'A' => 0m,
             'B' => hp * 0.5m,
-            'C' => hp * 0.7m,
+            'C' => hp * 0.3m,
             _ => hp
         };
     }
