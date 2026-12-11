@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EduReg.Core/EduReg.Core.csproj" />
+  <Project Path="EduReg.Tests/EduReg.Tests.csproj" />
+</Solution>
